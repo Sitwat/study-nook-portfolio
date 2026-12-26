@@ -1,0 +1,21 @@
+# Local state and secrets
+.DS_Store
+.env
+.env.*
+!.env.example
+*.p12
+*.jks
+*.keystore
+.signing/
+**/.signing/
+local.properties
+# Generated output
+node_modules/
+build/
+dist/
+*.apk
+*.idsig
+*.class
+*.dex
+__pycache__/
+.pytest_cache/

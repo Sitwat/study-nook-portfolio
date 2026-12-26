@@ -1,0 +1,9 @@
+{
+  "edition": "portfolio-demo",
+  "expectedEntries": [
+    6,
+    6
+  ],
+  "syllabusYear": 2027,
+  "storageKey": "study-nook-portfolio-demo-v1"
+}

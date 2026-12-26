@@ -1,0 +1,16 @@
+{
+  "name": "study-nook-portfolio",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A cosy offline study checklist for Pakistan Studies and Islamiyat.",
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "start": "python3 -m http.server 8768 --bind 127.0.0.1 --directory web",
+    "check": "node --check web/js/app.js && node --check web/js/syllabus.js && node --check web/sw.js",
+    "package:web": "python3 scripts/package_web.py",
+    "build:android": "python3 scripts/build_android.py"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
