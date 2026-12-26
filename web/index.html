@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>Study Nook · Portfolio Demo | Papersmashers</title>
+<meta name="theme-color" content="#dce5c6">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="Study Nook">
+<meta name="description" content="Your cosy Pakistan Studies and Islamiyat study workspace by Papersmashers.">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+<link rel="icon" type="image/png" href="icon-192.png">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<section class="opening" id="opening" aria-labelledby="opening-title">
+  <p class="opening-credit">
+    <strong>The Papersmashers</strong>
+    <span>by Sitwat Jaffar</span>
+  </p>
+  <svg class="opening-stationery" viewBox="0 0 190 140" aria-hidden="true" focusable="false">
+    <g transform="rotate(-11 78 70)" stroke-linejoin="round">
+      <rect x="43" y="25" width="82" height="99" rx="8" fill="#a0ad88"/>
+      <rect x="38" y="20" width="82" height="99" rx="7" fill="#efe5cf" stroke="#967b63" stroke-width="1.6"/>
+      <path d="M54 17v10m16-10v10m16-10v10m16-10v10" fill="none" stroke="#876a55" stroke-width="3.5" stroke-linecap="round"/>
+      <path d="M52 47h53M52 60h53M52 73h53M52 86h53M52 99h34" fill="none" stroke="#adaf95" stroke-width="1.5" stroke-linecap="round"/>
+    </g>
+    <g transform="rotate(24 145 77)" stroke="#846650" stroke-width="1.5" stroke-linejoin="round">
+      <rect x="140" y="37" width="10" height="68" rx="4" fill="#a1836b"/>
+      <path d="M140 100h10l-5 12Z" fill="#d7bf9e"/>
+      <path d="M143 108h4l-2 4Z" fill="#846650"/>
+      <path d="M142 47h8m-1-7h5v19" fill="none" stroke-linecap="round"/>
+    </g>
+  </svg>
+  <div class="opening-copy">
+    <h1 id="opening-title">Study Nook</h1>
+  </div>
+  <svg class="opening-doodle" viewBox="0 0 180 156" aria-hidden="true" focusable="false">
+    <g stroke="#8c6c55" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+      <ellipse cx="114" cy="94" rx="27" ry="34" fill="#b49070"/>
+      <path d="M94 73c-14 3-22 20-17 27s14 2 24-12m34-15c15 5 23 20 17 27s-16 1-23-12" fill="#b49070"/>
+      <ellipse cx="98" cy="119" rx="17" ry="14" fill="#be9c7a"/>
+      <ellipse cx="133" cy="120" rx="16" ry="14" fill="#be9c7a"/>
+      <circle cx="92" cy="29" r="13" fill="#be9c7a"/>
+      <circle cx="138" cy="29" r="13" fill="#be9c7a"/>
+      <path d="M84 51c-1-18 13-29 30-29 20 0 33 12 32 30-1 16-15 24-31 24-18 0-30-9-31-25Z" fill="#be9c7a"/>
+      <ellipse cx="115" cy="58" rx="13" ry="10" fill="#d8b99a" stroke="none"/>
+      <path d="M111 55q4-3 8 0l-4 3Z" fill="#8c6c55"/>
+      <path d="M115 58v3m0 0q-3 4-6 1m6-1q3 4 6 1" fill="none" stroke-width="1.6"/>
+      <circle cx="103" cy="49" r="1.7" fill="#725540" stroke="none"/>
+      <circle cx="127" cy="49" r="1.7" fill="#725540" stroke="none"/>
+      <path d="M13 114q21-6 43 5 20-10 41-3l-3 25q-20-5-38 6-24-11-45-7Z" fill="#8e9c78"/>
+      <path d="M17 110q20-5 39 7 19-11 37-5l-2 25q-19-4-35 6-20-12-40-8Z" fill="#eee0c2"/>
+      <path d="M56 117v26m-32-24q12-1 23 4m-24 3q12-1 24 5m18-7q9-5 20-4m-20 11q9-5 20-4" fill="none" stroke-width="1.4"/>
+    </g>
+  </svg>
+</section>
+<div class="shell" id="workspace" hidden>
+<aside class="sidebar">
+<div class="brand"><span class="mark" aria-hidden="true">✳</span> Study Nook</div>
+<nav class="nav" aria-label="Study workspace">
+<button data-page="syllabus" aria-current="page"><span aria-hidden="true">▤</span>Syllabus</button>
+<button data-page="coverage"><span aria-hidden="true">◔</span>Coverage</button>
+<button data-page="exams"><span aria-hidden="true">◫</span>Exams</button>
+<button data-page="reminders"><span aria-hidden="true">◷</span>Reminders</button>
+<button data-page="timetable"><span aria-hidden="true">▦</span>Timetable</button>
+</nav>
+<button class="install-button" id="install-open" type="button">Install Study Nook</button>
+<button class="sound" id="sound" aria-pressed="true">♪ &nbsp; Sound on</button>
+</aside>
+<main class="main">
+<p class="portfolio-notice" role="note">Portfolio demo · Sample topics only. This is not the complete exam syllabus.</p>
+<div class="top"><span id="workspace-name">Student Workspace</span><button class="avatar" id="edit-name" type="button">Edit name</button></div>
+<section class="hero" data-view="syllabus"><small id="hero-label">Study workspace</small><h1 id="title">My Syllabus</h1><p id="subtitle">Track what you know and make a plan for what’s next.</p></section>
+<div id="content"></div>
+<footer class="brand-footer">
+  <p class="brand-signature"><strong>Papersmashers</strong> <span>by Sitwat Jaffar</span></p>
+<p class="device-status" id="device-status" role="status">Saved on this device</p>
+</footer>
+</main>
+</div>
+<dialog id="student-profile" aria-labelledby="profile-title">
+  <form id="profile-form">
+    <h2 id="profile-title">Make this workspace yours</h2>
+    <label class="name-field">Your name
+      <input id="student-name" type="text" autocomplete="given-name" maxlength="60" required autofocus>
+    </label>
+    <div class="controls">
+      <button id="cancel-profile" type="button" hidden>Cancel</button>
+      <button class="primary" type="submit">Save name</button>
+    </div>
+  </form>
+</dialog>
+<dialog id="notes">
+<form id="note-form">
+<h2 id="note-title">Study note</h2>
+<label for="note-text" class="muted">What would you like to remember or revisit?</label>
+<textarea id="note-text" maxlength="500" placeholder="Write a note or a question…"></textarea>
+<div class="controls"><button type="button" id="cancel-note">Cancel</button><button class="primary">Save note</button></div>
+</form>
+</dialog>
+<dialog id="reminder-clock" aria-labelledby="clock-title">
+  <form id="clock-form">
+    <h2 id="clock-title">Choose a time</h2>
+    <div id="clock-face" role="group" aria-label="Hour on the clock"></div>
+    <div id="clock-fields" class="form">
+      <label>Minutes<input id="clock-minutes" type="number" min="0" max="59" required></label>
+      <label>AM or PM<select id="clock-period"><option>AM</option><option>PM</option></select></label>
+    </div>
+    <div class="controls">
+      <button id="cancel-clock" type="button">Cancel</button>
+      <button class="primary" type="submit">Use time</button>
+    </div>
+  </form>
+</dialog>
+<dialog id="install-help" aria-labelledby="install-title">
+<h2 id="install-title">Your own little study nook</h2>
+<p>Keep Pakistan Studies and Islamiyat on your phone’s Home Screen.</p>
+<ol><li>On iPhone, open Study Nook in <strong>Safari</strong>.</li><li>Open Safari’s <strong>Share</strong> menu and choose <strong>Add to Home Screen</strong>.</li><li>Keep <strong>Open as Web App</strong> enabled if it appears, then tap <strong>Add</strong>.</li></ol>
+<p>On Android, open Study Nook in <strong>Chrome</strong>, open its menu, then choose <strong>Install app</strong> or <strong>Add to Home screen</strong>.</p>
+<p id="install-detail">Open the installed app once while online to prepare offline access. Your checklists and notes are saved on this device. Reminders appear while the app is open.</p>
+<button class="primary" id="install-close" type="button">Got it</button>
+</dialog>
+<div id="alert" role="status"></div>
+<script defer src="js/syllabus.js"></script>
+<script defer src="js/app.js"></script>
+</body>
+</html>
