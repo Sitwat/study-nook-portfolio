@@ -1,0 +1,3 @@
+<resources><style name="AppTheme" parent="android:style/Theme.Material.Light.NoActionBar">
+<item name="android:fontFamily">sans</item><item name="android:windowLightStatusBar">true</item><item name="android:windowLightNavigationBar">true</item><item name="android:colorAccent">#687a52</item><item name="android:windowActionModeOverlay">true</item><item name="android:windowBackground">#dce5c6</item><item name="android:statusBarColor">#eee7d9</item><item name="android:navigationBarColor">#faf7ee</item><item name="android:windowEnableSplitTouch">true</item>
+</style></resources>
